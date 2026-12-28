@@ -18,7 +18,8 @@
     "skills",
     "commands",
     ".claude-plugin",
-    ".mcp.json"
+    ".mcp.json",
+    "NOTICE"
   ],
   "scripts": {
     "test": "node --test",
@@ -51,7 +52,7 @@
     "arabic-typography"
   ],
   "author": "Athul Iyju Jacob (https://athuliyjujacob.com)",
-  "license": "MIT",
+  "license": "Apache-2.0",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/aijacob/dhad.git"

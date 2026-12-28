@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://github.com/aijacob/dhad/actions/workflows/ci.yml"><img src="https://github.com/aijacob/dhad/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-1c1b18" alt="MIT license"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-Apache_2.0-1c1b18" alt="Apache 2.0 license"></a>
   <img src="https://img.shields.io/badge/dependencies-0-1c1b18" alt="Zero dependencies">
   <img src="https://img.shields.io/badge/node-%3E%3D20-1c1b18" alt="Node 20 or newer">
   <img src="https://img.shields.io/badge/MCP-server-1c1b18" alt="MCP server">
@@ -192,4 +192,10 @@ False positives are the most useful report you can send: open an issue with the 
 
 ## License
 
-MIT. Built by [Athul Iyju Jacob](https://athuliyjujacob.com) in Dubai.
+Apache 2.0. Built by [Athul Iyju Jacob](https://athuliyjujacob.com) in Dubai.
+
+**Using dhad in your own project?** If you share it or something built on it, keep the [NOTICE](https://github.com/aijacob/dhad/blob/main/NOTICE) file with it, as the license asks. A visible credit is optional and always welcome:
+
+```md
+[![Made with dhad](https://img.shields.io/badge/made_with-dhad-1c1b18)](https://github.com/aijacob/dhad)
+```
